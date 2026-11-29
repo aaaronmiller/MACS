@@ -931,7 +931,7 @@ Required:
 
 # Database
 
-DATABASE_URL=postgresql://user:password@localhost:5432/super_agent_monitor
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@localhost:5432/super_agent_monitor
 
 # OpenAI (for RAG embeddings)
 
